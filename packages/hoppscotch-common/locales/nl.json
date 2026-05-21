@@ -357,7 +357,8 @@
     "reading_files": "Fout tijdens het lezen van een of meer bestanden.",
     "fetching_access_tokens_list": "Er is iets misgegaan tijdens het ophalen van de lijst met tokens",
     "generate_access_token": "Er is iets misgegaan tijdens het genereren van het toegangstoken",
-    "delete_access_token": "Er is iets misgegaan tijdens het verwijderen van het toegangstoken"
+    "delete_access_token": "Er is iets misgegaan tijdens het verwijderen van het toegangstoken",
+    "cors_help": "This looks like a CORS error. The API server must send the \"Access-Control-Allow-Origin\" header. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS"
   },
   "export": {
     "as_json": "Exporteren als JSON",

@@ -727,7 +727,8 @@
     "generate_access_token": "Při generování přístupového tokenu se něco pokazilo",
     "delete_access_token": "Při mazání přístupového tokenu se něco pokazilo",
     "extension_not_found": "Rozšíření nenalezeno",
-    "invalid_request": "Neplatná data požadavku"
+    "invalid_request": "Neplatná data požadavku",
+    "cors_help": "This looks like a CORS error. The API server must send the \"Access-Control-Allow-Origin\" header. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS"
   },
   "export": {
     "as_json": "Exportovat jako JSON",

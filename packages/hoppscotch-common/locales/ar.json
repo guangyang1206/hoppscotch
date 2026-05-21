@@ -357,7 +357,8 @@
     "reading_files": "حدث خطأ أثناء قراءة واحد أو أكثر من الملفات.",
     "fetching_access_tokens_list": "حدث خطأ أثناء جلب قائمة الرموز",
     "generate_access_token": "حدث خطأ أثناء توليد رمز الوصول",
-    "delete_access_token": "حدث خطأ أثناء حذف رمز الوصول"
+    "delete_access_token": "حدث خطأ أثناء حذف رمز الوصول",
+    "cors_help": "This looks like a CORS error. The API server must send the \"Access-Control-Allow-Origin\" header. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS"
   },
   "export": {
     "as_json": "تصدير كملف JSON",

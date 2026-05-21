@@ -355,7 +355,8 @@
     "reading_files": "Fejl under læsning af en eller flere filer.",
     "fetching_access_tokens_list": "Noget gik galt under hentning af listen over tokens",
     "generate_access_token": "Noget gik galt under generering af adgangstoken",
-    "delete_access_token": "Noget gik galt under sletning af adgangstoken"
+    "delete_access_token": "Noget gik galt under sletning af adgangstoken",
+    "cors_help": "This looks like a CORS error. The API server must send the \"Access-Control-Allow-Origin\" header. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS"
   },
   "export": {
     "as_json": "Eksportér som JSON",

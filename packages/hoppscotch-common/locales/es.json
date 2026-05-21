@@ -756,7 +756,8 @@
     "generate_access_token": "Algo ha ido mal al generar el token de acceso",
     "delete_access_token": "Algo ha ido mal al borrar el token de acceso",
     "extension_not_found": "Extensión no encontrada",
-    "invalid_request": "Datos de solicitud no válidos"
+    "invalid_request": "Datos de solicitud no válidos",
+    "cors_help": "This looks like a CORS error. The API server must send the \"Access-Control-Allow-Origin\" header. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS"
   },
   "export": {
     "as_json": "Exportar como JSON",

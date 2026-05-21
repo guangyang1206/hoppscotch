@@ -354,7 +354,8 @@
     "reading_files": "Произошла ошибка при чтении файла или нескольких файлов",
     "fetching_access_tokens_list": "Something went wrong while fetching the list of tokens",
     "generate_access_token": "Что-то пошло не так в процессе генерации токена доступа",
-    "delete_access_token": "Что-то пошло не так в процессе удаления токена доступа"
+    "delete_access_token": "Что-то пошло не так в процессе удаления токена доступа",
+    "cors_help": "This looks like a CORS error. The API server must send the \"Access-Control-Allow-Origin\" header. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS"
   },
   "export": {
     "as_json": "Экспорт как JSON",

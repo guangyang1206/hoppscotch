@@ -571,7 +571,8 @@
     "fetching_access_tokens_list": "Une erreur est survenue lors de la récupération de la liste des jetons",
     "generate_access_token": "Une erreur est survenue lors de la génération du jeton d'authentification",
     "delete_access_token": "Une erreur est survenue lors de la suppression du jeton d'authentification",
-    "extension_not_found": "Extension non trouvée"
+    "extension_not_found": "Extension non trouvée",
+    "cors_help": "This looks like a CORS error. The API server must send the \"Access-Control-Allow-Origin\" header. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS"
   },
   "export": {
     "as_json": "Exporter en JSON",
