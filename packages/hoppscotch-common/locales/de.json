@@ -444,7 +444,8 @@
     "reading_files": "Fehler beim Lesen einer oder mehrerer Dateien.",
     "fetching_access_tokens_list": "Beim Abrufen der Liste der Tokens ist etwas schiefgegangen.",
     "generate_access_token": "Beim Generieren des Zugriffstokens ist etwas schiefgegangen.",
-    "delete_access_token": "Beim Löschen des Zugriffstokens ist etwas schiefgegangen."
+    "delete_access_token": "Beim Löschen des Zugriffstokens ist etwas schiefgegangen.",
+    "cors_help": "This looks like a CORS error. The API server must send the \"Access-Control-Allow-Origin\" header. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS"
   },
   "export": {
     "as_json": "Als JSON exportieren",

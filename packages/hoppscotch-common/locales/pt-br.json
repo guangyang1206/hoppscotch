@@ -425,7 +425,8 @@
     "reading_files": "Erro na leitura de um ou mais arquivos.",
     "fetching_access_tokens_list": "Algo deu errado ao buscar a lista de tokens",
     "generate_access_token": "Algo deu errado ao gerar o token de acesso",
-    "delete_access_token": "Algo deu errado ao excluir o token de acesso"
+    "delete_access_token": "Algo deu errado ao excluir o token de acesso",
+    "cors_help": "This looks like a CORS error. The API server must send the \"Access-Control-Allow-Origin\" header. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS"
   },
   "export": {
     "as_json": "Exportar como JSON",

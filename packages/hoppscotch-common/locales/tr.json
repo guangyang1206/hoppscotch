@@ -756,7 +756,8 @@
     "generate_access_token": "Erişim anahtarı oluşturulurken bir sorun oluştu.",
     "delete_access_token": "Erişim anahtarı silinirken bir sorun oluştu.",
     "extension_not_found": "Eklenti bulunamadı",
-    "invalid_request": "Geçersiz istek verisi"
+    "invalid_request": "Geçersiz istek verisi",
+    "cors_help": "This looks like a CORS error. The API server must send the \"Access-Control-Allow-Origin\" header. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS"
   },
   "export": {
     "as_json": "JSON olarak dışa aktar",
